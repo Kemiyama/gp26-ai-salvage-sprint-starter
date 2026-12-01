@@ -42,6 +42,7 @@ This week focuses on Explore, Collect and Deliver. Behaviour trees, A*, steering
 A **tag** names a particular saved commit: a snapshot of the project at that point. Later changes to a branch do not update that tagged snapshot.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 Check that Unity Hub can open **Unity 6.3 LTS**. Our teaching baseline is **6000.3.26f1**. If your school computer already has a newer released 6000.3.x patch, keep it for now and record the exact version. Do not upgrade during class merely to chase the newest patch. Installation time is separate from the short prediction exercise. Tell the teacher if setup is blocked; no coding is required on Monday.
 
 ## Stage 0 - Play and establish a baseline - DONE
@@ -97,6 +98,9 @@ Answer:
 ## The code you will work with
 
 | Location under Assets/SalvageSprint | Responsibility | This week's use |
+=======
+| Teacher tag | What it contains | When to use it |
+>>>>>>> c396f10ab241f060d49df85b86e18ab4d5b100e5
 =======
 | Teacher tag | What it contains | When to use it |
 >>>>>>> c396f10ab241f060d49df85b86e18ab4d5b100e5
